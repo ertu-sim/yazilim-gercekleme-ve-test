@@ -1,0 +1,9 @@
+// Yeni video eklemek için listeye bir kayıt ekle; kimlik web/js/veri.js ile aynı olmalı.
+export const VIDEOLAR = [
+ {id:"remotion-degisken", baslik:"Değişken nedir?", adimlar:["Değişken, veriyi saklayan adlı bir kutudur.","let yas = 20; ile kutu oluşturulur.","yas = 21; ile içindeki değer değişir.","Kutunun adıyla değere her yerden ulaşılır."], kod:["let yas = 20;","yas = 21;","console.log(yas); // 21"]},
+ {id:"remotion-dongu", baslik:"Döngü (for) nasıl çalışır?", adimlar:["Döngü, aynı işi tekrar tekrar yapar.","for üç parçadan oluşur: başlangıç, koşul, artış.","Koşul doğru olduğu sürece gövde çalışır.","Koşul yanlış olunca döngü biter."], kod:["for (let i = 0; i < 3; i++) {","  console.log(i);","}","// 0, 1, 2"]},
+ {id:"remotion-http", baslik:"HTTP istek ve yanıt nasıl çalışır?", adimlar:["Tarayıcı sunucuya bir istek (request) gönderir.","Sunucu isteği işler.","Sunucu durum koduyla bir yanıt (response) döner.","200 başarılı, 404 bulunamadı demektir."], kod:["GET /index.html HTTP/1.1","Host: ornek.com","","HTTP/1.1 200 OK"]},
+ {id:"remotion-api", baslik:"API nedir?", adimlar:["API, iki yazılımın konuştuğu ortak kapıdır.","Uygulama bir adrese istek gönderir.","Sunucu genellikle JSON verisi döner.","Uygulama bu veriyi ekranda gösterir."], kod:["fetch('/api/hava')","  .then(r => r.json())","  .then(v => console.log(v));"]},
+ {id:"remotion-algoritma", baslik:"Algoritma nedir?", adimlar:["Algoritma, bir problemi çözen adımlar dizisidir.","Girdi alır, işler ve çıktı üretir.","Adımlar net ve sıralı olmalıdır.","İyi algoritma doğru ve hızlı çalışır."], kod:["girdi: 3 sayı","en büyüğü bul","çıktı: en büyük sayı"]},
+ {id:"remotion-siralama", baslik:"Sıralama (bubble sort) nasıl çalışır?", adimlar:["Bubble sort komşu sayıları karşılaştırır.","Soldaki büyükse yerlerini değiştirir.","Bu geçiş tüm liste boyunca tekrarlanır.","Değişiklik kalmayınca liste sıralanmıştır."], kod:["[5, 2, 4]","[2, 5, 4]","[2, 4, 5]"]}
+];
