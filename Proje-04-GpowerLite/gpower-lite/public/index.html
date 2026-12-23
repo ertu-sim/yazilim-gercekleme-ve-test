@@ -1,0 +1,20 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kaç denek gerekir?</title>
+<style>:root{color-scheme:light dark}body{font:1rem/1.5 system-ui;max-width:32rem;margin:auto;padding:1rem}label{display:block;margin:.6rem 0}input,select,button{font:inherit;padding:.5rem;width:100%;box-sizing:border-box}output{display:block;font-size:1.3rem;margin-top:1rem;white-space:pre-line}</style>
+<h1>Kaç denek gerekir?</h1><p>Bağımsız iki grup t testi (a priori)</p>
+<label>Etki büyüklüğü d<input id="d" type="number" step="0.05" value="0.5"></label>
+<label>Alpha<input id="alpha" type="number" step="0.01" value="0.05"></label>
+<label>Güç<input id="power" type="number" step="0.01" value="0.8"></label>
+<label>Yön<select id="tails"><option value="2">Çift yönlü</option><option value="1">Tek yönlü</option></select></label>
+<label>Grup oranı n2/n1<input id="ratio" type="number" step="0.1" value="1"></label>
+<button id="go">Hesapla</button><output id="out" aria-live="polite"></output>
+<p><small>G*Power ile bağlantılı değildir. Araştırmada kullanmadan önce sonucu doğrulayın.</small></p>
+<script type="module">
+import { sampleSize } from "./engine.js";
+const el = (i) => document.getElementById(i);
+el("go").onclick = () => {
+  try {
+    const r = sampleSize(Object.fromEntries(["d","alpha","power","tails","ratio"].map((k) => [k, el(k).value])));
+    el("out").textContent = `Toplam ${r.total} denek (${r.n1} + ${r.n2})\nGerçekleşen güç: ${r.actualPower.toFixed(4)}\nKritik t: ${r.tCrit.toFixed(4)}, sd: ${r.df}`;
+  } catch (e) { el("out").textContent = e.message; }
+};
+</script>
