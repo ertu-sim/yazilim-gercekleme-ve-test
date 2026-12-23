@@ -1,1 +1,0 @@
-{"name":"gpower-lite","version":"0.1.0","private":true,"type":"module","bin":{"gpower-lite":"bin/cli.js"},"scripts":{"dev":"http-server public -p 3000 -c-1","test":"node --test","compare":"node scripts/compare.js","mcp":"node mcp/server.js"},"dependencies":{"@modelcontextprotocol/sdk":"^1.32.3","zod":"^4.6.7"},"devDependencies":{"http-server":"^14.1.1"}}
