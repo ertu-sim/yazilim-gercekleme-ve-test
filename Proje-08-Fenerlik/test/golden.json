@@ -1,0 +1,12 @@
+[
+ {"text":"15 Ocak final sınavıma geri sayım koy","type":"countdown"},
+ {"text":"Bugünkü yapılacaklarım: rapor yaz, spor, kitap oku","type":"todo"},
+ {"text":"İstanbul hava durumu","type":"weather"},
+ {"text":"saat göster","type":"clock"},
+ {"text":"not: hocaya e-posta at","type":"note"},
+ {"text":"her gün kitap okuma alışkanlığı","type":"habit"},
+ {"text":"8 bardak su takibi","type":"counter"},
+ {"text":"grafik: Pzt 2, Sal 4, Çar 3","type":"chart"},
+ {"text":"bağlantı ekle https://github.com","type":"link"},
+ {"text":"30 gün sonraki teslim için geri sayım","type":"countdown"}
+]

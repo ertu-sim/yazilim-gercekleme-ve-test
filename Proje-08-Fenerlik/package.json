@@ -1,0 +1,1 @@
+{"name":"fenerlik","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"node dev.js","test":"node --test test/schema.test.js","eval":"node test/eval.js","shots":"playwright test"}}
