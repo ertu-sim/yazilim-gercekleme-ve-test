@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "ToS Kalkan",
+  "version": "0.1.0",
+  "description": "Sözleşme sayfaları için doğrulanmış alıntılı risk raporu",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel"],
+  "host_permissions": ["https://api.openai.com/*", "https://api.anthropic.com/*", "https://generativelanguage.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "ToS Kalkan'ı aç" },
+  "side_panel": { "default_path": "panel.html" },
+  "options_page": "options.html"
+}
