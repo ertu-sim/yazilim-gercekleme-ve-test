@@ -1,0 +1,1 @@
+{"name":"se-primer","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"node dev.js","test":"node --test","eval":"node eval/run.js","score":"node eval/score.js","e2e":"cypress run"}}
