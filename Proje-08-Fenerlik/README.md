@@ -39,9 +39,6 @@ Ekran görüntüleri: `npm install -D @playwright/test`, `npx playwright install
 `npm test`: kural çözümleyici 10 golden niyette doğru türü üretir; şema, iyileştirme ve yerleşim testleri geçer. Bu sonuç yapay zekâ modelini ölçmez.
 Model sonucu (`npm run eval`): _(çalıştırınca buraya yazın)_
 
-## Ekran görüntüleri
-![Boş tuval](docs/bos-tuval.png)
-![Dolu tuval](docs/dolu-tuval.png)
 
 ## Sınırlar
 Giriş yalnızca yereldir; gerçek güvenlik sağlamaz ve cihazlar arasında eşitlenmez. `/api/widget` herkese açıktır, anahtarda kota sınırı tutun. Yazdığınız istek ve düzenlenen kutu Google’a gönderilir.
