@@ -33,7 +33,7 @@ Yapay zekâ için `.env.example` dosyasını `.env` yapıp anahtarı yazın. Ana
 Ekran görüntüleri: `npm install -D @playwright/test`, `npx playwright install chromium`, `npm run shots`.
 
 ## Vercel
-Root Directory: bu klasör. Framework: Other. Ortam değişkeni: `GEMINI_API_KEY`. Anahtar depoya yazılmaz.
+[Root Directory: bu klasör. Framework: Other. Ortam değişkeni: `GEMINI_API_KEY`. Anahtar depoya yazılmaz.](https://yazilim-gercekleme-ve-test-proje-08-seven.vercel.app/)
 
 ## Test sonuçları
 `npm test`: kural çözümleyici 10 golden niyette doğru türü üretir; şema, iyileştirme ve yerleşim testleri geçer. Bu sonuç yapay zekâ modelini ölçmez.
